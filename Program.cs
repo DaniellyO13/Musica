@@ -1,0 +1,73 @@
+﻿Console.BackgroundColor = ConsoleColor.DarkBlue;
+Console.ForegroundColor = ConsoleColor.White;
+Console.WriteLine("Audioslave - Like a Stone");
+Console.ResetColor();
+Console.WriteLine();
+
+Console.WriteLine("On a cobweb afternoon");
+Console.WriteLine("In a room full of emptiness");
+Console.WriteLine("By a freeway, I confess");
+Console.WriteLine("I was lost in the pages");
+Console.WriteLine("Of a book full or death");
+Console.WriteLine("Reading how we'll die alone");
+Console.WriteLine("And if we're good, We'll lay to rest ");
+Console.WriteLine("Anywhere we wanna go");
+Console.WriteLine();
+
+Console.ForegroundColor = ConsoleColor.DarkYellow;
+Console.WriteLine("In your house");
+Console.WriteLine("I long to be");
+Console.WriteLine("Room by room");
+Console.WriteLine("Patiently");
+Console.WriteLine("I'll wait for you there");
+Console.WriteLine("Like a stone");
+Console.WriteLine("I'll wait for you there");
+Console.WriteLine("Alone");
+Console.ResetColor();
+Console.WriteLine();
+
+Console.WriteLine("And on my deathbed, i will pray");
+Console.WriteLine("To the gods an the angels");
+Console.WriteLine("Like a pagan, to anyone");
+Console.WriteLine("Who will take me to heaven");
+Console.WriteLine("To a place i recall");
+Console.WriteLine("I was there so long ago");
+Console.WriteLine("The sky was bruised, the wine was bled");
+Console.WriteLine("And there you led me on");
+Console.WriteLine();
+
+Console.ForegroundColor = ConsoleColor.DarkYellow;
+Console.WriteLine("In your house");
+Console.WriteLine("I long to be");
+Console.WriteLine("Room by room");
+Console.WriteLine("Patiently");
+Console.WriteLine("I'll wait for you there");
+Console.WriteLine("Like a stone");
+Console.WriteLine("I'll wait for you there");
+Console.WriteLine("Alone");
+Console.WriteLine("Alone");
+Console.ResetColor();
+Console.WriteLine();
+
+Console.WriteLine("And on i read");
+Console.WriteLine("Untill the day was gone");
+Console.WriteLine("And i sat in regret");
+Console.WriteLine("Of all the things i've done");
+Console.WriteLine("For all that i've blessed");
+Console.WriteLine("And all that i've wronged");
+Console.WriteLine("In dreams untill my death");
+Console.WriteLine("I will wonder on");
+Console.WriteLine();
+
+Console.ForegroundColor = ConsoleColor.DarkYellow;
+Console.WriteLine("In your house");
+Console.WriteLine("I long to be");
+Console.WriteLine("Room by room");
+Console.WriteLine("Patiently");
+Console.WriteLine("I'll wait for you there");
+Console.WriteLine("Like a stone");
+Console.WriteLine("I'll wait for you there");
+Console.WriteLine("Alone");
+Console.WriteLine("Alone");
+Console.ResetColor();
+Console.WriteLine();
